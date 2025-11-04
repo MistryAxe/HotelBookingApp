@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Hotel Booking App",
+    "slug": "hotel-booking-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./materials/LOGO/80x80.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./materials/LOGO/120x120.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1E90FF"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.hotelbookingapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./materials/LOGO/80x80.png",
+        "backgroundColor": "#1E90FF"
+      },
+      "package": "com.yourcompany.hotelbookingapp"
+    },
+    "web": {
+      "favicon": "./materials/LOGO/40x40.png"
+    }
+  }
+}
